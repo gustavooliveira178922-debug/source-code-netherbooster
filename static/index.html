@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171411">
+  <meta name="description" content="NetherBoost — otimização server-side para Minecraft. Acompanhe versões, downloads e dicas para seu servidor.">
+  <title>NetherBoost — servidor no ritmo certo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="topline"><span>FERRAMENTAS PARA QUEM CUIDA DO SERVIDOR</span><span class="topline-right"><i class="status-dot"></i> RELEASE FEED <b id="feed-top-status">INICIALIZANDO</b></span></div>
+  <header class="nav-wrap">
+    <a class="brand" href="#top" aria-label="NetherBoost início">
+      <span class="brand-mark"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M7 7h30v30H7z" fill="#e35a38"/><path d="M13 31V13h5l8 10V13h5v18h-5l-8-10v10z" fill="#171411"/><path d="M7 7h7v7H7zM30 30h7v7h-7z" fill="#f3e8d5"/></svg></span>
+      <span class="brand-name">NETHER<span>BOOST</span><small>SERVER PERFORMANCE PROJECT</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="#recursos">Recursos</a><a href="#versoes">Versões</a><a href="#dicas">Guias</a><a href="#sobre">Sobre</a>
+    </nav>
+    <a class="nav-cta" href="#downloads">DOWNLOADS <span>↗</span></a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu">☰</button>
+  </header>
+
+  <main id="top">
+    <section class="hero section-shell">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> OTIMIZAÇÃO SERVER-SIDE <span class="eyebrow-tag">MC 26.3</span></div>
+        <h1>SEU SERVIDOR.<br><em>NO RITMO</em><br> CERTO.</h1>
+        <p class="hero-lead">Menos trabalho desnecessário nos bastidores. Mais atenção ao que importa: um mundo fluido para quem joga.</p>
+        <div class="hero-actions"><a class="button button-hot" href="#downloads">VER DOWNLOADS <span>↗</span></a><a class="text-link" href="#recursos">CONHECER O PROJETO <span>↓</span></a></div>
+        <div class="hero-stats">
+          <div><strong>3</strong><span>PERFIS DE<br>OTIMIZAÇÃO</span></div>
+          <div><strong>2</strong><span>EDIÇÕES<br>DE JOGO</span></div>
+          <div><strong>0</strong><span>MODS NO<br>CLIENTE</span></div>
+        </div>
+      </div>
+      <div class="hero-art-wrap">
+        <div class="art-index">FIG. 01 <span>THE NETHER / FIELD NOTES</span></div>
+        <div class="hero-art">
+          <svg class="nether-art" viewBox="0 0 760 610" role="img" aria-label="Ilustração gráfica de uma fortaleza do Nether sobre um mar de lava">
+            <defs>
+              <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#e3b78e" stroke-opacity=".12" stroke-width="1"/></pattern>
+              <pattern id="stone" width="68" height="46" patternUnits="userSpaceOnUse"><path d="M0 0H68M0 23H68M34 0V23M14 23V46M54 23V46" stroke="#e9c5a5" stroke-opacity=".18" stroke-width="2" fill="none"/></pattern>
+              <linearGradient id="lava" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffab4b"/><stop offset=".42" stop-color="#ef5c32"/><stop offset="1" stop-color="#8f2c26"/></linearGradient>
+              <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4b2327"/><stop offset=".55" stop-color="#281d20"/><stop offset="1" stop-color="#171719"/></linearGradient>
+            </defs>
+            <rect width="760" height="610" fill="url(#sky)"/><rect width="760" height="610" fill="url(#grid)"/>
+            <circle cx="572" cy="132" r="89" fill="#e76e48" opacity=".13"/><circle cx="572" cy="132" r="61" fill="none" stroke="#ef9a67" stroke-opacity=".45" stroke-width="2"/>
+            <path d="M0 318 62 273 107 299 158 220 198 262 247 188 292 255 340 206 384 267 435 194 478 248 528 185 579 240 636 195 690 259 760 216V610H0Z" fill="#281f21"/>
+            <path d="M0 364 69 319 112 341 164 274 213 317 257 245 305 315 357 263 411 326 462 253 514 317 569 260 626 323 685 271 760 330V610H0Z" fill="#3b2526"/>
+            <path d="M0 424 118 393 185 421 271 380 340 415 420 384 505 420 595 379 685 416 760 389V610H0Z" fill="#171719"/>
+            <path d="M80 301h158v31H80zM522 294h163v31H522z" fill="#171719" stroke="#8d5340" stroke-width="3"/>
+            <path d="M99 332v69M132 332v69M165 332v69M198 332v69M542 325v68M578 325v68M614 325v68M650 325v68" stroke="#89503b" stroke-width="9"/>
+            <path d="M264 164h85v280h-85zM249 141h115v26H249zM258 121h15v22h-15zM340 121h15v22h-15z" fill="#201b1c" stroke="#b47756" stroke-width="3"/>
+            <path d="M264 164h85v280h-85z" fill="url(#stone)" opacity=".9"/>
+            <path d="M421 128h92v316h-92zM408 105h118v27H408zM417 83h16v24h-16zM501 83h16v24h-16z" fill="#201b1c" stroke="#b47756" stroke-width="3"/>
+            <path d="M421 128h92v316h-92z" fill="url(#stone)" opacity=".9"/>
+            <path d="M349 202h72v242h-72z" fill="#1a1819" stroke="#a66b4e" stroke-width="3"/>
+            <path d="M365 228h40v216h-40z" fill="#4b1e2b" stroke="#d77c59" stroke-width="4"/>
+            <path d="M371 236h28v200h-28z" fill="#a94342" opacity=".85"/><path d="M371 236h28v200h-28z" fill="url(#grid)"/>
+            <g fill="#e78b52"><path d="M283 195h18v49h-18zM315 195h18v49h-18zM443 164h18v53h-18zM477 164h18v53h-18z"/><path d="M283 282h18v42h-18zM315 282h18v42h-18zM443 260h18v48h-18zM477 260h18v48h-18z" opacity=".62"/></g>
+            <path d="M0 469 84 451 154 470 221 445 292 466 363 446 434 470 502 447 575 472 645 450 760 477V610H0Z" fill="url(#lava)"/>
+            <path d="M0 492 98 478 182 497 263 476 341 499 424 477 508 501 596 480 679 500 760 483" fill="none" stroke="#ffbd62" stroke-width="8"/>
+            <path d="M0 539 72 526 138 548 221 523 305 549 382 526 470 550 556 528 652 553 760 530" fill="none" stroke="#ffcf7d" stroke-opacity=".65" stroke-width="4"/>
+            <path d="M0 422h80v72H0zM34 397h47v26H34zM622 419h138v86H622zM656 392h72v29h-72z" fill="#161719" stroke="#795044" stroke-width="3"/>
+            <g fill="#ffd18c"><circle cx="94" cy="383" r="4"/><circle cx="203" cy="354" r="3"/><circle cx="551" cy="356" r="5"/><circle cx="603" cy="426" r="3"/><circle cx="391" cy="115" r="3"/><circle cx="690" cy="178" r="4"/></g>
+            <g fill="#e46a43"><rect x="116" y="190" width="7" height="7"/><rect x="189" y="148" width="5" height="5"/><rect x="553" y="224" width="8" height="8"/><rect x="645" y="117" width="6" height="6"/></g>
+            <text x="34" y="52" fill="#f4ddc7" font-family="monospace" font-size="12" letter-spacing="3">NETHER REGION / 001</text>
+            <text x="34" y="574" fill="#2b1719" font-family="monospace" font-size="12" font-weight="bold" letter-spacing="3">KEEP YOUR TICKS IN LINE</text>
+          </svg>
+          <div class="art-stamp"><span>NB</span><small>FIELD<br>TESTED<br>IDEAS</small></div>
+          <div class="art-caption"><span>01—03</span><span>FORTRESS / LAVA / FLOW</span></div>
+        </div>
+        <div class="art-foot"><span>BUILT FOR SERVER OWNERS</span><span>EST. FOR THE OVERWORLD & BEYOND</span></div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-label="Características do projeto"><div class="ticker-track"><span>CHUNK MANAGEMENT</span><b>✳</b><span>RESOURCE AWARE</span><b>✳</b><span>JAVA + BEDROCK</span><b>✳</b><span>SERVER-SIDE</span><b>✳</b><span>CHUNK MANAGEMENT</span><b>✳</b><span>RESOURCE AWARE</span><b>✳</b><span>JAVA + BEDROCK</span><b>✳</b><span>SERVER-SIDE</span><b>✳</b></div></div>
+
+    <section class="section section-shell" id="recursos">
+      <div class="section-head"><div><div class="section-kicker">01 / FEITO PARA O LADO DO SERVIDOR</div><h2>AJUDA ONDE<br><em>O TRABALHO ACONTECE.</em></h2></div><p>NetherBoost reúne monitoramento e operações auxiliares com limites. A ideia não é fazer mágica: é evitar trabalho que não precisa acontecer.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card feature-dark"><div class="feature-number">01</div><div class="feature-icon icon-bars"><i></i><i></i><i></i><i></i></div><h3>CPU & MEMÓRIA</h3><p>Observe recursos, acompanhe a pressão do servidor e reduza tarefas auxiliares quando a máquina já estiver ocupada.</p><span class="feature-tag">MONITORAMENTO ADAPTATIVO</span></article>
+        <article class="feature-card feature-rust"><div class="feature-number">02</div><div class="feature-icon icon-chunk"><i></i><i></i><i></i><i></i></div><h3>CHUNK CONTROL</h3><p>Fila limitada, pedidos deduplicados e pré-carregamento controlado para não transformar exploração em uma avalanche de trabalho.</p><span class="feature-tag">FILA COM LIMITES</span></article>
+        <article class="feature-card feature-cream"><div class="feature-number">03</div><div class="feature-icon icon-pulse">⌁</div><h3>DIAGNÓSTICO</h3><p>TPS, MSPT e benchmarks ajudam a observar o comportamento real em vez de prometer números que variam por hospedagem.</p><span class="feature-tag">MÉTRICAS OBSERVADAS</span></article>
+      </div>
+      <div class="compat-strip"><span class="compat-label">FEITO PARA CONVIVER COM</span><div class="compat-item"><b>JAVA</b><small>EDITION</small></div><div class="compat-item"><b>BEDROCK</b><small>VIA GEYSER</small></div><div class="compat-item"><b>FLOODGATE</b><small>INTEGRAÇÃO OPCIONAL</small></div><div class="compat-note">SEM MOD NO CLIENTE <span>↗</span></div></div>
+    </section>
+
+    <section class="release-section" id="versoes">
+      <div class="section-shell release-inner">
+        <div class="section-head release-head"><div><div class="section-kicker light">02 / DIÁRIO DE DESENVOLVIMENTO</div><h2>O QUE <em>MUDOU.</em></h2></div><div class="feed-state"><i class="status-dot"></i><span id="feed-state-text">CONECTANDO AO FEED</span><small id="feed-checked">ATUALIZAÇÃO AUTOMÁTICA · 60S</small></div></div>
+        <div class="release-toolbar"><span>VERSÕES E NOTAS DE LANÇAMENTO</span><span id="feed-source">AGUARDANDO FONTE</span></div>
+        <div class="release-list" id="release-list"><article class="release-placeholder"><div class="placeholder-mark">↻</div><div><b>Carregando histórico de versões</b><p>Consultando o feed do projeto…</p></div></article></div>
+        <div class="release-foot"><span>O site consulta as Releases públicas do GitHub a cada 60 segundos.</span><a href="#downloads" class="text-link text-link-light">VER PLATAFORMAS <span>↓</span></a></div>
+      </div>
+    </section>
+
+    <section class="section section-shell versions-section" id="downloads">
+      <div class="section-head"><div><div class="section-kicker">03 / ESCOLHA SUA PLATAFORMA</div><h2>UM PROJETO.<br><em>TRÊS CAMINHOS.</em></h2></div><p>Escolha o arquivo correspondente ao software do seu servidor. Confira as notas da versão antes de instalar e mantenha um backup.</p></div>
+      <div class="version-grid" id="version-grid">
+        <article class="version-card"><div class="version-top"><span class="platform-icon purpur-icon">P</span><span class="version-label">PLUGIN</span></div><div class="platform-name">PURPUR</div><div class="version-line"><strong>1.1.1</strong><span>PRÉVIA TÉCNICA</span></div><p>Correção de empacotamento e metadados da edição Purpur.</p><a class="version-link" data-platform="purpur" href="#github-setup">VER RELEASE <span>↗</span></a></article>
+        <article class="version-card version-featured"><div class="version-top"><span class="platform-icon paper-icon">P</span><span class="version-label">PLUGIN</span></div><div class="platform-name">PAPER</div><div class="version-line"><strong>1.0.0</strong><span>PRÉVIA TÉCNICA</span></div><p>Edição preparada para servidores Paper e plugins Bukkit.</p><a class="version-link" data-platform="paper" href="#github-setup">VER RELEASE <span>↗</span></a></article>
+        <article class="version-card"><div class="version-top"><span class="platform-icon fabric-icon">F</span><span class="version-label">MOD SERVER-SIDE</span></div><div class="platform-name">FABRIC</div><div class="version-line"><strong>1.0.0</strong><span>PRÉVIA TÉCNICA</span></div><p>Port para o ambiente Fabric. Não exige mod nos jogadores.</p><a class="version-link" data-platform="fabric" href="#github-setup">VER RELEASE <span>↗</span></a></article>
+      </div>
+      <div class="github-setup" id="github-setup"><div class="github-mark">GH</div><div><b>Conecte as Releases do seu repositório</b><p>Configure <code>GITHUB_REPOSITORY=usuario/repositorio</code> no servidor do site. Os botões acima passam a apontar para os arquivos publicados nas Releases.</p></div><span class="setup-arrow">↗</span></div>
+      <p class="release-disclaimer">As versões acima refletem o histórico deste projeto. Os pacotes foram preparados como prévias técnicas; valide cada build no servidor de destino antes de usar em produção.</p>
+    </section>
+
+    <section class="tips-section" id="dicas">
+      <div class="section-shell tips-inner">
+        <div class="tips-intro"><div class="section-kicker">04 / NOTAS DE CAMPO</div><h2>PEQUENOS AJUSTES.<br><em>TESTES MELHORES.</em></h2><p>Dicas práticas para administrar seu servidor sem cair em promessas de otimização milagrosa.</p><div class="tip-index"><span>FIELD NOTES</span><b>NB—04</b></div></div>
+        <div class="tips-content"><div class="tips-filter" id="tips-filter"><button class="active" data-filter="all">TODAS</button><button data-filter="primeiros passos">COMEÇAR</button><button data-filter="chunks">CHUNKS</button><button data-filter="diagnóstico">DIAGNÓSTICO</button><button data-filter="geyser">JAVA + BEDROCK</button></div><div class="tips-list" id="tips-list"><div class="tip-loading">Carregando as notas…</div></div></div>
+      </div>
+    </section>
+
+    <section class="about-section section-shell" id="sobre"><div class="about-mark">NB<span>✳</span></div><div><div class="section-kicker">05 / SOBRE O NETHERBOOST</div><h2>SEM PROMESSA<br>DE <em>MILAGRE.</em></h2></div><p>NetherBoost é um projeto de otimização server-side. Ele acompanha o estado do servidor e organiza tarefas auxiliares para tentar reduzir trabalho desnecessário. O resultado depende do hardware, da configuração, dos plugins, dos jogadores e do mundo.</p></section>
+  </main>
+
+  <footer class="footer"><div class="footer-main"><a class="brand brand-footer" href="#top"><span class="brand-mark"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M7 7h30v30H7z" fill="#e35a38"/><path d="M13 31V13h5l8 10V13h5v18h-5l-8-10v10z" fill="#171411"/></svg></span><span class="brand-name">NETHER<span>BOOST</span><small>SERVER PERFORMANCE PROJECT</small></span></a><p>Construído para quem mantém o mundo rodando.</p><a href="#top" class="back-top">VOLTAR AO TOPO ↑</a></div><div class="footer-bottom"><span>© <span id="year"></span> NETHERBOOST PROJECT</span><span>FEITO COM CUIDADO · SERVIDO EM RUST</span><span id="footer-feed">FEED LOCAL</span></div></footer>
+  <script src="/app.js" defer></script>
+</body>
+</html>
